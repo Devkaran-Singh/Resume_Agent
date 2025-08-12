@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Agent</title>
+    <link rel="stylesheet" href="output.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body class="bg-gray-900 h-screen flex flex-col overflow-hidden">
+    <header
+      class="fixed top-0 w-full flex border-b-2 border-gray-700 items-center justify-between p-5 bg-gray-900"
+    >
+      <span class="text-3xl text-white">ChatAI</span>
+      <span class="text-xl text-gray-400">powered by GPT</span>
+    </header>
+    <main
+      class="flex-1 overflow-y-auto text-white scrollbar-custom p-3 mt-[72px] mb-[90px]"
+    >
+    </main>
+    <footer
+      class="fixed bottom-0 w-full border-t-2 border-gray-700 flex justify-center p-5 bg-gray-900"
+    >
+      <input
+        type="text"
+        placeholder="Type your message..."
+        class="h-[60px] w-[450px] p-2 border-1 border-gray-800 focus:outline-none focus:border-gray-600 text-gray-300 rounded-2xl"
+      />
+      <button
+        class="bg-blue-700 text-white p-4 font-bold rounded-2xl text-xl ml-3 hover:bg-blue-800 cursor-pointer active:opacity-70"
+      >
+        Send
+      </button>
+    </footer>
+  </body>
+</html>

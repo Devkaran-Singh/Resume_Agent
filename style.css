@@ -1,0 +1,57 @@
+.question {
+  margin: 10px;
+  padding: 10px 20px 10px 10px;
+  text-align: right;
+  width: 250px;
+  font-size: 1.3rem;
+  color: white;
+  cursor: text;
+  border-bottom-left-radius: 1.3rem;
+  border-top-left-radius: 1.3rem;
+  border-top-right-radius: 1.3rem;
+  margin-left: auto;
+  background-color: rgb(74, 74, 240);
+}
+
+.answer {
+  margin: 10px;
+  padding: 10px 10px 10px 20px;
+  text-align: left;
+  width: 600px;
+  font-size: 1.3rem;
+  color: white;
+  cursor: text;
+  border-bottom-right-radius: 1.3rem;
+  border-top-left-radius: 1.3rem;
+  border-top-right-radius: 1.3rem;
+  background-color: #202429;
+}
+
+.think {
+  margin: 10px;
+  font-size: 1.3rem;
+  animation: change 2s ease-in-out infinite;
+}
+
+@keyframes change {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.scrollbar-custom::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #4b5563;
+  border-radius: 4px;
+}
