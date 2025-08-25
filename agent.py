@@ -121,7 +121,7 @@ If the user is engaging in discussion, try to steer them towards getting in touc
         messages = [{"role": "system", "content": self.system_prompt()}] + history + [{"role": "user", "content": message}]
         done = False
         while not done:
-            response = self.openrouter.chat.completions.create(model="openai/gpt-4o-mini", messages=messages, tools=tools)
+            response = self.openrouter.chat.completions.create(model="meta-llama/llama-3.1-70b-instruct", messages=messages, tools=tools)
             finish_reason = response.choices[0].finish_reason
             if finish_reason=="tool_calls":
                 message = response.choices[0].message
